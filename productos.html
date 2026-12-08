@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Cat&aacute;logo de productos de Magic Notes." name="description"/>
+  <title>
+   Productos | Magic Notes
+  </title>
+  <link href="assets/logo.png" rel="icon" type="image/svg+xml"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+  <script defer="" src="js/config.js">
+  </script>
+  <script defer="" src="js/data.js">
+  </script>
+  <script defer="" src="js/app.js">
+  </script>
+ </head>
+ <body data-page="productos">
+  <div class="announcement-bar">
+   Ideas, color y creatividad para todos tus d&iacute;as
+  </div>
+  <header class="site-header">
+   <div class="header-inner">
+    <a class="brand" href="index.html">
+     <img alt="" height="58" src="assets/logo.png" width="64"/>
+     <span>
+      Magic
+      <strong>
+       Notes
+      </strong>
+      <small>
+       PAPELER&Iacute;A CREATIVA
+      </small>
+     </span>
+    </a>
+    <button aria-expanded="false" aria-label="Abrir men&uacute;" class="menu-toggle" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav aria-label="Navegaci&oacute;n principal" class="main-nav">
+     <a href="index.html">
+      Inicio
+     </a>
+     <a class="active" href="productos.html">
+      Productos
+     </a>
+     <a href="servicios.html">
+      Servicios
+     </a>
+    </nav>
+    <div class="header-actions">
+     <form action="productos.html" class="header-search" method="get" role="search">
+      <input aria-label="Buscar productos" name="q" placeholder="Buscar productos..." type="search"/>
+      <button aria-label="Buscar" type="submit">
+       <svg viewbox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8">
+        </circle>
+        <path d="m16 16 5 5">
+        </path>
+       </svg>
+      </button>
+     </form>
+     <a aria-label="Ir al carrito" class="cart-link" href="carrito.html">
+      <svg viewbox="0 0 24 24">
+       <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6">
+       </path>
+       <circle cx="9.5" cy="20" r="1.2">
+       </circle>
+       <circle cx="18" cy="20" r="1.2">
+       </circle>
+      </svg>
+      <span class="cart-count" data-cart-count="">
+       0
+      </span>
+     </a>
+    </div>
+   </div>
+  </header>
+  <main>
+   <section class="page-hero page-width">
+    <div>
+     <span class="eyebrow">
+      TODO PARA TUS IDEAS
+     </span>
+     <h1>
+      Nuestros
+      <span>
+       productos.
+      </span>
+     </h1>
+     <p>
+      Explora los materiales que te acompa&ntilde;an en cada proyecto.
+     </p>
+    </div>
+    <div class="page-hero-mark">
+     ✳
+    </div>
+   </section>
+   <section class="catalog-section page-width">
+    <div class="catalog-topline">
+     <div>
+      <span class="eyebrow">
+       CAT&Aacute;LOGO
+      </span>
+      <h2>
+       Encuentra tu pr&oacute;ximo favorito
+      </h2>
+     </div>
+     <div class="catalog-count" id="product-count">
+      Cargando productos...
+     </div>
+    </div>
+    <div class="catalog-search">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8">
+      </circle>
+      <path d="m16 16 5 5">
+      </path>
+     </svg>
+     <input aria-label="Buscar en el cat&aacute;logo" id="catalog-search" placeholder="&iquest;Qu&eacute; est&aacute;s buscando?" type="search"/>
+     <button id="clear-search" type="button">
+      Limpiar
+     </button>
+    </div>
+    <div class="filter-block">
+     <span class="filter-label">
+      Categor&iacute;as
+     </span>
+     <div class="filter-chips" id="category-filters">
+     </div>
+    </div>
+    <div class="filter-block tag-filter-block">
+     <span class="filter-label">
+      Etiquetas
+     </span>
+     <div class="filter-chips" id="tag-filters">
+     </div>
+    </div>
+    <div class="catalog-divider">
+    </div>
+    <div class="product-grid" id="catalog-products">
+    </div>
+    <div class="empty-state" hidden="" id="catalog-empty">
+     <span>
+      &telrec;
+     </span>
+     <h3>
+      No encontramos productos
+     </h3>
+     <p>
+      Prueba con otra palabra o cambia los filtros.
+     </p>
+     <button class="button button-outline" id="reset-filters" type="button">
+      Ver todo el cat&aacute;logo
+     </button>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="page-width footer-main">
+    <div class="footer-brand">
+     <a class="brand" href="index.html">
+      <img alt="" height="58" src="assets/logo.png" width="64"/>
+      <span>
+       Magic
+       <strong>
+        Notes
+       </strong>
+       <small>
+        PAPELER&Iacute;A CREATIVA
+       </small>
+      </span>
+     </a>
+     <p>
+      Un espacio para encontrar inspiraci&oacute;n, organizaci&oacute;n y color.
+     </p>
+    </div>
+    <div>
+     <h3>
+      Explora
+     </h3>
+     <a href="index.html">
+      Inicio
+     </a>
+     <a href="productos.html">
+      Productos
+     </a>
+     <a href="servicios.html">
+      Servicios
+     </a>
+    </div>
+    <div>
+     <h3>
+      Contacto
+     </h3>
+     <a data-whatsapp-contact="" href="#">
+      WhatsApp
+     </a>
+     <span>
+      Puebla, M&eacute;xico
+     </span>
+    </div>
+    <div>
+     <h3>
+      S&iacute;guenos
+     </h3>
+     <span>
+      Instagram
+     </span>
+     <span>
+      Facebook
+     </span>
+     <span>
+      TikTok
+     </span>
+    </div>
+   </div>
+   <div class="footer-bottom page-width">
+    <span>
+     &copy; 2026 Magic Notes &middot; Papeler&iacute;a creativa
+    </span>
+    <span>
+     Hecho para dar vida a tus ideas ✦
+    </span>
+   </div>
+  </footer>
+  \n
+  <div aria-live="polite" class="toast" role="status">
+  </div>
+  <dialog class="product-dialog" id="product-dialog">
+   <button aria-label="Cerrar" class="dialog-close" type="button">
+    &times;
+   </button>
+   <div class="dialog-content">
+   </div>
+  </dialog>
+ </body>
+</html>
